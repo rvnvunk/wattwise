@@ -274,6 +274,7 @@ input:focus, select:focus { outline: 2px solid var(--green); outline-offset: 1px
 .add-habit input:first-child { flex: 3; }
 .add-habit input:nth-child(2) { flex: 1; }
 .table-scroll { overflow-x: auto; }
+.habit-table td.habit-name { min-width: 170px; }
 .badge {
   display: inline-block;
   background: var(--green-soft);
