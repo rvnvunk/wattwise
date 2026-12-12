@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly tracker | WattWise</title>
+  <meta name="description" content="WattWise helps dorm students see, track and cut their electricity use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span>WattWise</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="tracker.html" class="active" aria-current="page">Tracker</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Weekly saving challenge</h1>
+        <p>Check off a habit each day you do it. WattWise adds up your progress and the energy you saved this week.</p>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:20px">
+        <div class="card">
+          <div class="label muted small-text">Weekly progress</div>
+          <div class="result-total" id="progress-text">0%</div>
+          <div class="progress-wrap"><div class="progress"><span id="progress-bar"></span></div></div>
+          <div class="muted small-text" id="progress-count">0 of 0 checks</div>
+        </div>
+        <div class="card">
+          <div class="label muted small-text">Energy saved this week</div>
+          <div class="result-total" id="saved-kwh">0 kWh</div>
+          <div class="muted small-text" id="saved-cost">about ₩0 and 0 kg CO₂</div>
+        </div>
+        <div class="card">
+          <div class="label muted small-text">Current level</div>
+          <div class="result-total" id="level-name">Starter</div>
+          <div class="muted small-text" id="level-hint">Reach 30% to become a Saver.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+          <h2 style="margin:0">This week</h2>
+          <button class="btn ghost small" id="reset-week" type="button">Reset checks</button>
+        </div>
+        <div class="table-scroll">
+          <table class="habit-table" id="habit-table"></table>
+        </div>
+        <form class="add-habit" id="habit-form" novalidate>
+          <input id="habit-text" type="text" maxlength="60" placeholder="Add your own habit, e.g. Shower 5 minutes shorter" aria-label="New habit">
+          <input id="habit-kwh" type="number" min="0" max="10" step="0.01" placeholder="kWh saved / day" aria-label="kWh saved per day">
+          <button class="btn" type="submit">Add habit</button>
+        </form>
+        <p class="error-msg" id="habit-error" aria-live="polite"></p>
+        <p class="muted small-text">Need ideas? <a href="tips.html">Browse tips</a> and add them here with one click.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">WattWise · Data Literacy Foundations Assignment 4 · All numbers are estimates for learning and planning.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/tracker.js"></script>
+</body>
+</html>

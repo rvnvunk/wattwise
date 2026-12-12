@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator | WattWise</title>
+  <meta name="description" content="WattWise helps dorm students see, track and cut their electricity use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span>WattWise</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculator.html" class="active" aria-current="page">Calculator</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Usage calculator</h1>
+        <p>Add each device in your room. WattWise estimates your monthly electricity use, cost and CO₂, and shows which device uses the most.</p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h2>My devices</h2>
+          <form id="device-form" novalidate>
+            <div class="form-row">
+              <div class="full">
+                <label for="appliance">Device</label>
+                <select id="appliance"></select>
+              </div>
+              <div>
+                <label for="watts">Power (W)</label>
+                <input id="watts" type="number" min="1" max="5000" step="1">
+              </div>
+              <div>
+                <label for="hours">Hours / day</label>
+                <input id="hours" type="number" min="0.1" max="24" step="0.1" value="2">
+              </div>
+              <div>
+                <label for="qty">Count</label>
+                <input id="qty" type="number" min="1" max="20" step="1" value="1">
+              </div>
+              <div>
+                <button type="submit" class="btn">Add</button>
+              </div>
+            </div>
+            <div id="custom-name-wrap" style="margin-top:10px;display:none">
+              <label for="custom-name">Device name</label>
+              <input id="custom-name" type="text" maxlength="30" placeholder="e.g. Air purifier">
+            </div>
+            <p class="error-msg" id="form-error" aria-live="polite"></p>
+          </form>
+          <ul class="device-list" id="device-list"></ul>
+          <p class="empty" id="empty-msg">No devices yet. Add your first device above.</p>
+          <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+            <button class="btn ghost small" id="sample-btn" type="button">Load a sample room</button>
+            <button class="btn ghost small" id="clear-btn" type="button">Clear all</button>
+          </div>
+        </div>
+
+        <div class="card" id="results">
+          <h2>Monthly estimate</h2>
+          <div class="result-total" id="total-kwh">0 kWh</div>
+          <p class="result-sub">per month (30 days)</p>
+          <div class="result-grid">
+            <div class="stat"><div class="label">Cost</div><div class="value" id="total-cost">₩0</div></div>
+            <div class="stat"><div class="label">CO₂</div><div class="value" id="total-co2">0 <small>kg</small></div></div>
+          </div>
+          <h3 style="font-size:1rem">Breakdown</h3>
+          <ul class="bar-list" id="bar-list"></ul>
+          <div class="insight" id="insight">Add devices to see which one uses the most.</div>
+          <div class="rate-row">
+            <div>
+              <label for="rate">Electricity rate (₩ per kWh)</label>
+              <input id="rate" type="number" min="1" max="1000" step="1">
+            </div>
+          </div>
+          <p class="muted small-text">The default rate and CO₂ factor (0.46 kg per kWh) are rough averages. Change the rate to match your bill.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">WattWise · Data Literacy Foundations Assignment 4 · All numbers are estimates for learning and planning.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/calculator.js"></script>
+</body>
+</html>

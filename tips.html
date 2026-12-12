@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saving tips | WattWise</title>
+  <meta name="description" content="WattWise helps dorm students see, track and cut their electricity use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span>WattWise</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+        <li><a href="tips.html" class="active" aria-current="page">Tips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="page-head">
+        <h1>Saving tips</h1>
+        <p>Practical ideas for a dorm room. Filter by category or search, then add a tip to your weekly tracker.</p>
+      </div>
+
+      <div class="filter-bar" id="filter-bar">
+        <input class="search" id="search" type="search" placeholder="Search tips" aria-label="Search tips">
+      </div>
+      <p class="tip-count" id="tip-count"></p>
+      <div class="grid-3" id="tip-grid"></div>
+      <p class="empty" id="no-tips" style="display:none">No tips match your search.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">WattWise · Data Literacy Foundations Assignment 4 · All numbers are estimates for learning and planning.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/tips.js"></script>
+</body>
+</html>

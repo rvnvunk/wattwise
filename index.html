@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WattWise | Save energy in your dorm room</title>
+  <meta name="description" content="WattWise helps dorm students see, track and cut their electricity use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+  <header class="navbar">
+    <nav class="container" aria-label="Main">
+      <a href="index.html" class="logo"><span class="logo-mark">⚡</span>WattWise</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="tracker.html">Tracker</a></li>
+        <li><a href="tips.html">Tips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero">
+        <div class="hero-text">
+          <span class="eyebrow">For dorm students</span>
+          <h1>See where your dorm <span>electricity</span> goes, then cut it.</h1>
+          <p>WattWise turns your devices into simple numbers: kWh, won and CO₂. Then it helps you build small daily habits that actually lower your usage.</p>
+          <div class="hero-actions">
+            <a href="calculator.html" class="btn">Calculate my usage</a>
+            <a href="tracker.html" class="btn secondary">Start the weekly challenge</a>
+          </div>
+        </div>
+        <div class="card summary-card" id="summary">
+          <h3>My snapshot</h3>
+          <div class="stat-row">
+            <div class="stat"><div class="label">Monthly usage</div><div class="value" id="sum-kwh">0 <small>kWh</small></div></div>
+            <div class="stat"><div class="label">Monthly cost</div><div class="value" id="sum-cost">₩0</div></div>
+            <div class="stat"><div class="label">Habits done this week</div><div class="value" id="sum-habits">0%</div></div>
+            <div class="stat"><div class="label">Saved this week</div><div class="value" id="sum-saved">0 <small>kWh</small></div></div>
+          </div>
+          <p class="muted small-text" id="sum-hint" style="margin-bottom:0">Add your devices in the calculator to fill in your snapshot.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="section-title">What you can do here</h2>
+        <div class="grid-3">
+          <a href="calculator.html" class="card feature-card" style="text-decoration:none;color:inherit">
+            <div class="icon">🔌</div>
+            <h3>Usage calculator</h3>
+            <p>Add the devices in your room and see your monthly kWh, cost and CO₂. Find out which device uses the most.</p>
+          </a>
+          <a href="tracker.html" class="card feature-card" style="text-decoration:none;color:inherit">
+            <div class="icon">✅</div>
+            <h3>Weekly habit tracker</h3>
+            <p>Check off energy saving habits each day. Watch your progress bar and estimated savings grow.</p>
+          </a>
+          <a href="tips.html" class="card feature-card" style="text-decoration:none;color:inherit">
+            <div class="icon">💡</div>
+            <h3>Saving tips</h3>
+            <p>Browse practical tips by category. Add any tip to your tracker with one click.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="how grid-2">
+        <div class="card">
+          <h2 class="section-title">How it works</h2>
+          <ol class="steps">
+            <li><strong>List your devices.</strong><br><span class="muted">Pick from common dorm devices and enter how many hours you use them.</span></li>
+            <li><strong>Find your biggest user.</strong><br><span class="muted">The calculator ranks devices so you know where to start.</span></li>
+            <li><strong>Pick a few habits.</strong><br><span class="muted">Choose tips that target your biggest user and add them to your tracker.</span></li>
+            <li><strong>Check them off every day.</strong><br><span class="muted">Small actions add up over a week.</span></li>
+          </ol>
+        </div>
+        <div class="card">
+          <h2 class="section-title">Why it matters</h2>
+          <p class="muted">Most students never see their own electricity numbers. Bills are shared or included in dorm fees, so it is hard to know if a heater or a desktop is the real problem.</p>
+          <p class="muted">WattWise does not need any account or server. Your data stays in your own browser.</p>
+          <a href="tips.html" class="btn secondary">Browse tips</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">WattWise · Data Literacy Foundations Assignment 4 · All numbers are estimates for learning and planning.</div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
